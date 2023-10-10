@@ -1,1 +1,1 @@
-This page refers back to [Home].
+This page refers back to [[Home]]
