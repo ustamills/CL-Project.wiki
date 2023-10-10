@@ -1,0 +1,1 @@
+All pages will have this **Footer**
